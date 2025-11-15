@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Database } from "@/integrations/supabase/types";
-import DecolarLogo from "./DecolarLogo";
 import { Loader2, AlertCircle, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -83,8 +82,10 @@ const GroupsPanel = () => {
       <div className="min-h-screen bg-gray-50 dark:bg-decolar-dark-bg">
         <div className="flex items-center justify-center min-h-screen">
           <div className="text-center space-y-4">
-            <DecolarLogo className="h-16 w-auto mx-auto animate-pulse" />
-            <div className="flex items-center space-x-2 text-decolar-dark dark:text-white">
+            <h1 className="text-4xl font-poppins font-bold text-decolar-dark dark:text-white animate-pulse">
+              Decolar Marketing
+            </h1>
+            <div className="flex items-center justify-center space-x-2 text-decolar-dark dark:text-white">
               <Loader2 className="h-5 w-5 animate-spin text-decolar-primary" />
               <span className="font-inter font-medium">Carregando grupos...</span>
             </div>
@@ -123,7 +124,6 @@ const GroupsPanel = () => {
         ) : groups.length === 0 ? (
           <div className="text-center py-12">
             <div className="bg-white dark:bg-decolar-dark-card rounded-lg border-2 border-gray-200 dark:border-gray-600 p-8 max-w-md mx-auto shadow-sm">
-              <DecolarLogo className="h-16 w-auto mx-auto mb-4 opacity-50" />
               <h3 className="text-xl font-poppins font-semibold text-decolar-dark dark:text-white mb-2">
                 Nenhum grupo encontrado
               </h3>

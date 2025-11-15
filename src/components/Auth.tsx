@@ -4,7 +4,6 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { useToast } from '@/hooks/use-toast';
-import DecolarLogo from './DecolarLogo';
 import { Loader2, Mail, Lock } from 'lucide-react';
 
 export default function Auth() {
@@ -55,11 +54,8 @@ export default function Auth() {
     <div className="min-h-screen bg-gray-50 dark:bg-decolar-dark-bg flex items-center justify-center p-4">
       <Card className="w-full max-w-md bg-white dark:bg-decolar-dark-card border-2 border-decolar-primary shadow-lg">
         <CardHeader className="text-center space-y-4">
-          <div className="flex justify-center">
-            <DecolarLogo className="h-16 w-auto" />
-          </div>
-          <CardTitle className="text-2xl font-poppins font-bold text-decolar-dark dark:text-white">
-            Entrar
+          <CardTitle className="text-3xl font-poppins font-bold text-decolar-dark dark:text-white">
+            Decolar Marketing
           </CardTitle>
           <p className="text-sm text-decolar-gray dark:text-gray-300 font-inter">
             Entre com suas credenciais para acessar o sistema
